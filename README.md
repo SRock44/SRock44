@@ -158,27 +158,27 @@ The lightest tier, sized to run fully on-device for fast, low-resource triage.
 <div align="center">
 
 <!--START_SECTION:waka-->
-**2477 commits in the last 365 days across 66 owned repos**
+**2905 commits in the last 365 days across 66 owned repos**
 
 ```text
-🌞 Morning                259 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.46 %
-🌆 Daytime                1076 commits        ███████████░░░░░░░░░░░░░░   43.44 %
-🌃 Evening                786 commits         ████████░░░░░░░░░░░░░░░░░   31.73 %
-🌙 Night                  356 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.37 %
+🌞 Morning                336 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.57 %
+🌆 Daytime                1269 commits        ███████████░░░░░░░░░░░░░░   43.68 %
+🌃 Evening                864 commits         ███████░░░░░░░░░░░░░░░░░░   29.74 %
+🌙 Night                  436 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.01 %
 ```
-📅 **I'm Most Productive on Monday**
+📅 **I'm Most Productive on Wednesday**
 
 ```text
-Monday                   408 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.47 %
-Tuesday                  322 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.00 %
-Wednesday                350 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.13 %
-Thursday                 403 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.27 %
-Friday                   316 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.76 %
-Saturday                 337 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.61 %
-Sunday                   341 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.77 %
+Monday                   463 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.94 %
+Tuesday                  371 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.77 %
+Wednesday                530 commits         █████░░░░░░░░░░░░░░░░░░░░   18.24 %
+Thursday                 438 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.08 %
+Friday                   352 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.12 %
+Saturday                 364 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.53 %
+Sunday                   387 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.32 %
 ```
 
- Last Updated on 11/30/2026 UTC
+ Last Updated on 12/07/2026 UTC
 <!--END_SECTION:waka-->
 
 </div>
